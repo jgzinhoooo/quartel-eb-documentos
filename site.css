@@ -131,6 +131,7 @@ code { font-size: .95em; color: #e2eecb; }
   background: #243326;
 }
 .support p { color: var(--muted); max-width: 44rem; margin-bottom: 0; }
+.support .button { margin-top: 1rem; }
 .footer { border-top: 1px solid var(--line); padding-block: 1.1rem 1.5rem; color: var(--muted); }
 @media (max-width: 48rem) {
   .hero { grid-template-columns: 1fr; }
