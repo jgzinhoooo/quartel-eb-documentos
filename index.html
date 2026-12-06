@@ -4,10 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#141b16">
-  <title>Quartel EB | Bot da comunidade de RP</title>
-  <meta name="description" content="Conheça o bot Quartel EB no Discord. Consulte comandos, avisos, treinos, resultados e atendimento da comunidade de RP no Roblox.">
+  <title>Privacidade e termos | Quartel EB</title>
+  <meta name="description" content="Consulte a Política de Privacidade e os Termos de Serviço do Quartel EB e veja como fazer pedidos sobre seus dados.">
   <link rel="stylesheet" href="site.css">
-  <script src="site.js" defer></script>
 </head>
 <body class="home">
   <a class="skip" href="#conteudo">Pular para o conteúdo</a>
@@ -15,119 +14,38 @@
     <div class="wrap bar">
       <a class="brand" href="./"><span class="mark" aria-hidden="true">EB</span> Quartel EB</a>
       <nav aria-label="Navegação principal">
-        <a href="#recursos">Recursos</a>
-        <a href="#comandos">Comandos</a>
-        <a href="#atendimento">Atendimento</a>
+        <a href="privacidade/">Privacidade</a>
+        <a href="termos/">Termos</a>
+        <a href="#atendimento">Contato</a>
       </nav>
     </div>
   </header>
-  <main id="conteudo">
-    <section class="wrap hero" aria-labelledby="titulo">
-      <div class="hero-copy">
-        <p class="eyebrow">Bot para Discord · RP no Roblox</p>
-        <h1 id="titulo">Quartel<span> EB</span></h1>
-        <p class="hero-intro">Avisos do quartel, treinos e chamados de atendimento no Discord da comunidade Exército Brasileiro Do Kill.</p>
-        <div class="actions">
-          <a class="button primary" href="#comandos">Ver comandos</a>
-          <a class="button secondary" href="#atendimento">Como pedir ajuda</a>
-        </div>
-      </div>
-      <figure class="preview">
-        <figcaption><span class="preview-dot" aria-hidden="true"></span> Exemplo de atendimento</figcaption>
-        <div class="preview-body">
-          <div class="preview-row">
-            <div class="mark" aria-hidden="true">EB</div>
-            <div><strong>Quartel EB</strong><span class="preview-label">Painel do bot no Discord</span></div>
-          </div>
-          <div class="preview-message">
-            <strong>Atendimento do Quartel EB</strong>
-            <p>Clique em <b>Abrir ticket</b> para falar com a equipe em um canal privado.</p>
-            <span class="sample-button">Abrir ticket</span>
-          </div>
-          <div class="preview-command"><span aria-hidden="true">/</span> <code>/ticket abrir</code></div>
-        </div>
-      </figure>
+  <main class="wrap" id="conteudo">
+    <section class="hero" aria-labelledby="titulo">
+      <h1 id="titulo">Privacidade<br>e termos</h1>
+      <p class="hero-intro">Veja como o Quartel EB usa dados no Discord da comunidade e quais regras se aplicam ao uso do bot.</p>
     </section>
 
-    <section class="wrap section" id="recursos" aria-labelledby="recursos-titulo">
-      <h2 id="recursos-titulo">Recursos do bot</h2>
-      <div class="cards">
-        <article class="card">
-          <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4h14v16H5zM8 9h8M8 13h8M8 17h5"/></svg></span>
-          <h3>Avisos e notícias</h3>
-          <p>A equipe autorizada publica avisos nos canais configurados e abre tópicos no fórum de Notícias.</p>
-        </article>
-        <article class="card">
-          <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 6h16v14H4zM8 4v4m8-4v4M4 10h16m-12 5h3m3 0h2"/></svg></span>
-          <h3>Treinos e resultados</h3>
-          <p>Anúncios de treino aparecem no horário local de cada membro. Promoções e resultados são publicados pela equipe.</p>
-        </article>
-        <article class="card">
-          <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4zM8 9h8m-8 3h5"/></svg></span>
-          <h3>Atendimento privado</h3>
-          <p>Abra um chamado para conversar com a equipe. Cada membro pode ter um ticket aberto por vez.</p>
-        </article>
+    <section class="documents" aria-label="Documentos">
+      <div class="card">
+        <h2>Política de Privacidade</h2>
+        <p>Saiba quais dados são usados, quem pode ver seus chamados e o que fica salvo depois que eles são fechados.</p>
+        <a class="button primary" href="privacidade/">Ler política</a>
+      </div>
+      <div class="card">
+        <h2>Termos de Serviço</h2>
+        <p>Consulte as regras para usar o bot, publicar no servidor e pedir atendimento à equipe.</p>
+        <a class="button secondary" href="termos/">Ler termos</a>
       </div>
     </section>
 
-    <section class="wrap section" id="comandos" aria-labelledby="comandos-titulo">
-      <h2 id="comandos-titulo">Guia de comandos</h2>
-      <p class="section-intro">Use os comandos no servidor do Quartel EB no Discord.</p>
-      <div class="command-groups">
-        <details open>
-          <summary>Para membros</summary>
-          <dl class="command-list">
-            <div><dt><code>/eb</code></dt><dd>Lista os principais recursos do bot.</dd></div>
-            <div><dt><code>/ticket abrir</code></dt><dd>Abre um chamado privado.</dd></div>
-            <div><dt><code>/ticket fechar</code></dt><dd>Fecha o atendimento no canal do ticket.</dd></div>
-          </dl>
-        </details>
-        <details>
-          <summary>Para a equipe</summary>
-          <dl class="command-list">
-            <div><dt><code>/eb-publicar aviso</code></dt><dd>Envia um aviso ao canal configurado.</dd></div>
-            <div><dt><code>/eb-publicar treino</code></dt><dd>Anuncia um treino. Digite o horário de Brasília no formato <code>DD/MM/AAAA HH:MM</code>.</dd></div>
-            <div><dt><code>/eb-publicar promocao</code></dt><dd>Publica a nova patente e o membro escolhido.</dd></div>
-            <div><dt><code>/eb-publicar resultado</code></dt><dd>Publica resultados de CFC, ESA, AMAN/EsPCEx ou APG.</dd></div>
-            <div><dt><code>/eb-publicar noticia</code></dt><dd>Cria um tópico no fórum de Notícias.</dd></div>
-            <div><dt><code>/ticket reabrir</code></dt><dd>Reabre um atendimento pela equipe autorizada.</dd></div>
-          </dl>
-        </details>
-        <details>
-          <summary>Para administradores</summary>
-          <dl class="command-list">
-            <div><dt><code>/eb-config</code></dt><dd>Vincula canais e gerencia cargos autorizados por área.</dd></div>
-            <div><dt><code>/eb-ticket configurar</code></dt><dd>Define a categoria e o cargo da equipe de atendimento.</dd></div>
-            <div><dt><code>/eb-ticket painel</code></dt><dd>Publica o painel de atendimento no canal atual.</dd></div>
-            <div><dt><code>/eb-ticket pausar</code> e <code>/eb-ticket retomar</code></dt><dd>Controlam a abertura de novos chamados.</dd></div>
-          </dl>
-        </details>
-      </div>
-    </section>
-
-    <section class="wrap section" id="atendimento" aria-labelledby="atendimento-titulo">
-      <div class="support">
-        <div>
-          <h2 id="atendimento-titulo">Atendimento</h2>
-          <p>No Discord da comunidade, use <strong>Abrir ticket</strong> no painel ou digite <code>/ticket abrir</code>. Explique o que precisa no canal que o bot criar.</p>
-          <p>Se a abertura estiver indisponível, procure a administração do servidor em mensagem privada.</p>
-          <a class="button secondary" href="https://discord.com/app">Abrir o Discord</a>
-        </div>
-        <div class="support-info">
-          <h3>O que acontece ao fechar?</h3>
-          <p>A equipe ainda pode consultar a conversa e reabrir o ticket. Para pedir acesso, correção ou exclusão dos seus dados, consulte a <a href="privacidade/">Política de Privacidade</a>.</p>
-        </div>
-      </div>
+    <section class="support" id="atendimento" aria-labelledby="atendimento-titulo">
+      <h2 id="atendimento-titulo">Pedidos sobre seus dados</h2>
+      <p>Para pedir acesso, correção ou exclusão, fale com a equipe pelo painel de atendimento no Discord da comunidade. Se o painel estiver indisponível, procure a administração do servidor em mensagem privada.</p>
     </section>
   </main>
   <footer class="footer">
-    <div class="wrap footer-content">
-      <div><strong>Quartel EB</strong><p>Projeto independente de roleplay no Roblox.</p></div>
-      <nav aria-label="Documentos">
-        <a href="termos/">Termos de Serviço</a>
-        <a href="privacidade/">Política de Privacidade</a>
-      </nav>
-    </div>
+    <div class="wrap">Quartel EB · Projeto independente de roleplay no Roblox.</div>
   </footer>
 </body>
 </html>
